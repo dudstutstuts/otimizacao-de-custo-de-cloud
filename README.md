@@ -62,6 +62,15 @@ streamlit run app.py
 - Configure credenciais AWS localmente.
 - Permissao minima: `ce:GetCostAndUsage`.
 
+## Deploy no Streamlit Community Cloud
+
+- Este projeto fixa a versao do Python em `3.12` via arquivo `runtime.txt`.
+- Se o log do deploy mostrar Python `3.14.x`, faca um novo deploy apos o commit desse arquivo.
+- No Streamlit Cloud, configure:
+	- Repository: `otimizacao-de-custo-de-cloud`
+	- Branch: `main`
+	- Main file path: `app.py`
+
 ## Ideias para evoluir (nivel recrutador)
 
 - Adicionar autenticacao e multi-tenant
