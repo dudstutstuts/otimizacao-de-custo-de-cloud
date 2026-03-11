@@ -1,0 +1,13 @@
+resource_id,provider,resource_type,region,cpu_utilization_pct,memory_utilization_pct,storage_utilization_pct,provisioned_cpu,used_cpu,storage_gb,used_storage_gb,hourly_cost_usd,hours_in_month
+vm-001,AWS,VM,us-east-1,12,25,65,8,2,100,65,0.32,730
+vm-002,AWS,VM,us-east-1,78,70,80,4,3,80,64,0.18,730
+vm-003,GCP,VM,us-central1,18,22,55,16,5,200,110,0.55,730
+vm-004,OCI,VM,sa-saopaulo-1,45,40,60,8,5,120,72,0.29,730
+st-001,AWS,Storage,us-east-1,0,0,10,0,0,1000,100,0.045,730
+st-002,GCP,Storage,us-central1,0,0,72,0,0,500,360,0.032,730
+st-003,OCI,Storage,sa-saopaulo-1,0,0,15,0,0,1200,180,0.041,730
+db-001,AWS,Database,us-east-1,35,52,70,16,8,400,280,0.62,730
+db-002,GCP,Database,us-central1,20,30,48,8,3,300,145,0.37,730
+db-003,OCI,Database,sa-saopaulo-1,58,60,77,8,6,350,269,0.43,730
+vm-005,AWS,VM,eu-west-1,9,18,30,8,1,90,27,0.34,730
+vm-006,GCP,VM,us-central1,28,35,40,4,2,70,28,0.16,730
